@@ -49,7 +49,7 @@ Design Pattern: Singleton usage for managers
 Persistence: Unity PlayerPrefs
 
 📷 GamePlay
-[![Watch the video](https://img.youtube.com/vi/VIDEO_ID/0.jpg)](https://youtu.be/rGKJBLt4RlY)
+[![Watch the video](https://img.youtube.com/vi/VIDEO_ID/hqdefault.jpg)](https://youtu.be/rGKJBLt4RlY)
 
 🚀 How to Play
 
