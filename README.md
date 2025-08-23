@@ -1,91 +1,168 @@
-🥕 Carrot Catcher[Production ready]
+# 🥕 Carrot Collect 2 - Unity Game Portfolio Project
 
-Carrot Catcher is a 2D arcade game where you play as a clever fox trying to collect carrots while avoiding tricky enemies. With dashing mechanics, progressive levels, and multiple enemy types, the game blends speed, strategy, and fun in a simple but engaging portfolio project.
+A complete, production-ready 2D top-down adventure game built with Unity 6.0, featuring a fox protagonist collecting carrots while avoiding wolves across 10 challenging levels.
 
-🎮 Gameplay
+## 🎮 Game Overview
 
-Player Character: Fox 🦊
+**Carrot Collect 2** is a polished 2D action-adventure game where players control a nimble fox navigating through various environments to collect carrots while avoiding dangerous wolves. The game features progressive difficulty, smooth controls, and engaging gameplay mechanics perfect for showcasing Unity development skills.
 
-Can move with touchscreen controls or WASD + Space (for dash).
-
-Can dash to escape enemies or grab carrots faster.
-
-Enemies:
-
-🐧 Penguin – slow but can dash.
-
-🦆 Duck – fast but cannot dash.
-
-Levels: 10 progressively harder levels.
-
-Objective: Collect all carrots without being caught.
-
-Win Condition: Finish all carrots in a level to advance.
-
-✨ Features
-
-📱 Dual Input Support – Touchscreen controls + keyboard (WASD + Space).
-
-⚡ Dash Mechanic – For both the fox and penguin enemies.
-
-🎵 Background Music Manager (Singleton).
-
-🕹️ Game Manager (Singleton) – handles game flow, win/lose conditions.
-
-💾 PlayerPrefs Integration – tracks unlocked levels and player settings (mute, etc.).
-
-📢 AdMob Integration – ready for monetization.
-
-🎨 Free Assets – sprites, audio, and UI elements.
-
-🛠️ Tech Stack
-
-Engine: Unity (C#)
-
-Platform: Android + PC (Unity build target)
-
-Design Pattern: Singleton usage for managers
-
-Persistence: Unity PlayerPrefs
+### Core Gameplay Features
+- **10 Progressive Levels** with increasing difficulty
+- **Smooth Movement System** with dash mechanics
+- **Intelligent Enemy AI** (Penguin and Duck with different behaviors)
+- **Collectible System** with carrot gathering objectives
+- **Level Progression** with unlockable content
+- **Professional Audio** with dynamic BGM and sound effects
 
 📷 GamePlay
 
 
 [![Watch the video](https://img.youtube.com/vi/rGKJBLt4RlY/hqdefault.jpg)](https://youtu.be/rGKJBLt4RlY)
 
-🚀 How to Play
+## 🚀 Technical Features
 
-Clone or download this repository.
+### Core Systems
+- **Player Controller** with Rigidbody2D physics
+- **Enemy AI System** with pathfinding and dash mechanics
+- **Level Management** with ScriptableObject-based data
+- **Audio Management** with persistent BGM across scenes
+- **UI System** with level selection and progression tracking
 
-Open in Unity (2021.x or later).
+### Mobile Integration
+- **Google AdMob 10.4.1** fully integrated
+- **Android Build Support** with proper configuration
+- **Mobile-Optimized Controls** and performance
 
-Build & run on your preferred platform (Android / PC).
+### Architecture
+- **Singleton Pattern** for managers (BGM, AdMob)
+- **ScriptableObject Data** for level configuration
+- **Event-Driven Systems** for scene management
+- **Modular Component Design** for easy maintenance
 
-Controls:
+## 🎯 Game Mechanics
 
-Keyboard: Move with WASD, Dash with Space.
+### Player Movement
+- **WASD/Touchpad joystick** for movement
+- **Dash Ability Space or Dash button** with cooldown system
+- **Smooth Rotation** towards movement direction
+- **Boundary Constraints** to keep player in level
 
-Mobile: Touchscreen joystick + button.
+### Enemy Behavior
+- **Ducks**: Fast movement speed but can't dash.
+- **Penguins**: Can dash but slow moving
+- **Smart Pathfinding** around obstacles
+- **Dynamic Animation** based on movement state
 
-📌 Project Status
+### Level Progression
+- **10 Unique Levels** with different enemy configurations
+- **Progressive Unlocking** system
+- **Collectible Objectives** (carrots) per level
+- **Win Conditions** based on carrot collection
 
-✅ Finished & production-ready.
-🎯 Built as a portfolio game project to showcase Unity + C# skills.
+### Audio Experience
+- **Background Music** that changes per scene
+- **Sound Effects** for actions and interactions
+- **Persistent Audio** across scene transitions
 
-🔮 Future Ideas (if expanded)
+## 📱 Mobile Features
 
-More levels & enemy variations.
+### AdMob Integration
+- **Interstitial Ads** with proper lifecycle management
+- **Ad Preloading** for smooth user experience
+- **Platform-Specific** ad unit IDs
+- **Error Handling** and fallback systems
 
-Power-ups (speed boost, shield, double carrots).
+### Performance Optimization
+- **Mobile-First Design** principles
+- **Efficient Rendering** with 2D pipeline
+- **Memory Management** for mobile devices
+- **Touch-Friendly Controls**
 
-Local multiplayer (two-player carrot race).
+## 🛠️ Development Setup
 
-👨‍💻 Developer
+### Prerequisites
+- Unity 6.0.1.16f1 or later
+- Visual Studio 2019/2022 or VS Code
+- Android SDK (for mobile builds)
 
-Made by [Your Name]
+### Installation
+1. Clone this repository
+2. Open the project in Unity Hub
+3. Install required packages (AdMob, Input System)
+4. Configure your AdMob app ID in `AdMobManager.cs`
 
-Portfolio project built to demonstrate Unity 2D, C#, mobile controls, monetization, and game architecture.
+### Build Configuration
+- **Target Platform**: Android, Windows, macOS
+- **Graphics API**: OpenGL ES 3.0 (Android), DirectX 11 (Windows)
+- **Scripting Backend**: IL2CPP for mobile, Mono for desktop
 
-📜 License
+## 📊 Project Structure
 
-This project uses free assets and is intended for portfolio and learning purposes only.
+```
+Assets/
+├── Scripts/
+│   ├── Player/          # Player controller and camera
+│   ├── Enemy/           # Wolf AI and behavior
+│   ├── Managers/        # Game systems (BGM, AdMob)
+│   ├── UI/              # Level selection and UI
+│   ├── Data/            # Level configuration
+│   └── Systems/         # Core game systems
+├── Scenes/              # 10 game levels + UI scenes
+├── Prefabs/             # Reusable game objects
+├── Materials/            # Visual materials and shaders
+├── Audio/               # BGM and sound effects
+└── Animations/          # Character and UI animations
+```
+
+## 🎯 Portfolio Highlights
+
+### Technical Excellence
+- **Modern Unity 6.0** implementation
+- **Professional Code Architecture** with proper patterns
+- **Mobile-First Development** with AdMob integration
+- **Performance Optimization** for various platforms
+
+### Game Design
+- **Complete Game Loop** with 10 levels
+- **Progressive Difficulty** system
+- **Engaging Mechanics** (dash, collectibles, enemies)
+- **Polish and Polish** - production-ready quality
+
+### Industry Standards
+- **AdMob Integration** following Google's best practices
+- **Proper Input Handling** with Unity's Input System
+- **Scene Management** with proper transitions
+- **Data Persistence** using PlayerPrefs
+
+## 🚀 Future Enhancements
+
+### Potential Additions
+- **More Enemy Types** with unique behaviors
+- **Power-ups and Special Abilities**
+- **Level Editor** for custom content
+- **Multiplayer Support** for cooperative play
+- **Achievement System** for player engagement
+
+### Technical Improvements
+- **Save System** with cloud backup
+- **Analytics Integration** for player insights
+- **Localization** for multiple languages
+- **Cross-Platform** save data synchronization
+
+## 📝 License
+
+This project is developed as a portfolio piece. All assets and code are created for demonstration purposes.
+
+## 🤝 Contact
+
+This game was developed as part of a professional portfolio showcasing Unity development skills. The project demonstrates proficiency in:
+
+- **Game Development** with Unity
+- **Mobile Game Development** and optimization
+- **AdMob Integration** and monetization
+- **Professional Code Architecture** and best practices
+- **Complete Game Production** from concept to deployment
+
+---
+
+*Built with Unity 6.0.1.16f1 | Production Ready | Portfolio Project*
