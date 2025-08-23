@@ -1,0 +1,58 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/MainMenu.unity
+    guid: 45c329deb95a86dda8ebed25e0b4d97b
+  - enabled: 1
+    path: Assets/Scenes/LevelSelect.unity
+    guid: 738f820452136a30090aebf95c01fe0e
+  - enabled: 1
+    path: Assets/Scenes/Level1.unity
+    guid: 2cda990e2423bbf4892e6590ba056729
+  - enabled: 1
+    path: Assets/Scenes/Level2.unity
+    guid: c6de78999961c5df79fcbab56ae78360
+  - enabled: 1
+    path: Assets/Scenes/GameOver.unity
+    guid: 868e7c9b73420757f9d7f5ebb5511074
+  - enabled: 1
+    path: Assets/Scenes/Level4.unity
+    guid: 182ac62b6ab513f339a6f49515724e23
+  - enabled: 1
+    path: Assets/Scenes/Level5.unity
+    guid: 58a3a6e51c7e01487926088e57a6a670
+  - enabled: 1
+    path: Assets/Scenes/Level3.unity
+    guid: 09211eaf57e73c64293db6a71c693a25
+  - enabled: 1
+    path: Assets/Scenes/Level6.unity
+    guid: 627d1dc50af883e809ba527ec995a5b2
+  - enabled: 1
+    path: Assets/Scenes/Level7.unity
+    guid: 7d09f714e20e8a563b6fb673c25eb4e8
+  - enabled: 1
+    path: Assets/Scenes/Level8.unity
+    guid: 56d0c7c1cd5adbebead00641cf4d2ab5
+  - enabled: 1
+    path: Assets/Scenes/Level9.unity
+    guid: 6d1b8c71a925faf5590df5c12539f279
+  - enabled: 1
+    path: Assets/Scenes/Level10.unity
+    guid: e9f3d20169da38d1a86f55d0dd703d58
+  - enabled: 1
+    path: Assets/Scenes/TestScene.unity
+    guid: 0bebafa2f93d0f00bb7cb5fc928ab3df
+  - enabled: 1
+    path: Assets/Scenes/LevelCleared.unity
+    guid: ebc51360bd7fed3ddbdbce4c953c5a97
+  - enabled: 1
+    path: Assets/Scenes/GameCompleted.unity
+    guid: 0feba95f767f4488caa8943d61aa7ad9
+  m_configObjects:
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 3590b91b4603b465dbb4216d601bff33, type: 3}
+  m_UseUCBPForAssetBundles: 0
