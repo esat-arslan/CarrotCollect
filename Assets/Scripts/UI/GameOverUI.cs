@@ -40,6 +40,7 @@ public class GameOverUI : MonoBehaviour
     /// </summary>
     public void GoHome()
     {
+        Debug.Log("GoHome");
         SceneManager.LoadScene("MainMenu");
     }
 }

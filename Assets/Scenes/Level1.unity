@@ -1336,10 +1336,6 @@ PrefabInstance:
       value: Fox
       objectReference: {fileID: 0}
     - target: {fileID: 5145999375543196516, guid: 42649415df7b781a3b71833055845845, type: 3}
-      propertyPath: dashSpeed
-      value: 40
-      objectReference: {fileID: 0}
-    - target: {fileID: 5145999375543196516, guid: 42649415df7b781a3b71833055845845, type: 3}
       propertyPath: carrotsLeftText
       value: 
       objectReference: {fileID: 1886526781}

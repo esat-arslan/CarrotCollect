@@ -181,7 +181,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   moveSpeed: 15
-  dashSpeed: 30
+  dashSpeed: 40
   dashDuration: 0.2
   dashCooldown: 1
   rotationSpeed: 10

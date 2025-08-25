@@ -38,6 +38,7 @@ public class LevelSelect : MonoBehaviour
     /// </summary>
     public void MainMenu()
     {
+        Debug.Log("Main menu pressed");
         SceneManager.LoadScene("MainMenu");
     }
 
